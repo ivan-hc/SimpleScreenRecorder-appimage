@@ -29,6 +29,8 @@ _post_installation_processes() {
 	# Add here your code
 }
 
+export ICON="https://raw.githubusercontent.com/ivan-hc/SimpleScreenRecorder-appimage/refs/heads/main/simplescreenrecorder.png"
+
 ##########################################################################################################################################################
 #	SETUP THE ENVIRONMENT
 ##########################################################################################################################################################
